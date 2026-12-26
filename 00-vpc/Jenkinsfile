@@ -55,7 +55,6 @@ pipeline {
             //         string(name: 'PERSON', defaultValue: 'Mr Jenkins', description: 'Who should I say hello to?')
             //     }
             // }
-            
             steps {
                 script{
                     withAWS(region:'us-east-1',credentials:'aws-creds') {
