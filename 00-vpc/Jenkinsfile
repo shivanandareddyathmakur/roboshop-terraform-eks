@@ -65,12 +65,12 @@ pipeline {
                     }
                 }
             }
+        }
         stage('Trigger SG') {
             steps {
                 build job: '10-sgs',
                     wait: false,       // Wait for downstream job to finish
                     propagate: false   // Fail upstream if downstream fails
-                }
             }
         }
     }
